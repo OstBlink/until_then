@@ -1,0 +1,61 @@
+name: until_then
+description: "A simple small application to show how much time left until we meet again!"
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.5
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  image_path: lib/assets/icon.png
+
+flutter:
+  uses-material-design: true
+  assets:
+    - lib/assets/
+  fonts:
+    - family: JetBrainsMono
+      fonts:
+        - asset: lib/assets/fonts/JetBrainsMono/JetBrainsMono-Regular.ttf
+        - asset: lib/assets/fonts/JetBrainsMono/JetBrainsMono-Bold.ttf
+          weight: 700
+    - family: FiraCode
+      fonts:
+        - asset: lib/assets/fonts/FiraCode/FiraCode-Regular.ttf
+        - asset: lib/assets/fonts/FiraCode/FiraCode-Bold.ttf
+          weight: 700
+    - family: Dot Matrix
+      fonts:
+        - asset: lib/assets/fonts/DotMatrix/DotMatrix-Regular.ttf
+        - asset: lib/assets/fonts/DotMatrix/DotMatrix-Bold.ttf
+          weight: 700
+    - family: ComicShannsMono
+      fonts:
+        - asset: lib/assets/fonts/ComicShannsMono/ComicShannsMonoNerdFontMono-Regular.otf
+        - asset: lib/assets/fonts/ComicShannsMono/ComicShannsMonoNerdFontMono-Bold.otf
+          weight: 700
+    - family: Agave
+      fonts:
+        - asset: lib/assets/fonts/Agave/AgaveNerdFontMono-Regular.ttf
+        - asset: lib/assets/fonts/Agave/AgaveNerdFontMono-Bold.ttf
+          weight: 700
+    - family: ThreeTwentySevenZero
+      fonts:
+        - asset: lib/assets/fonts/3270/3270NerdFontMono-Condensed.ttf
+        - asset: lib/assets/fonts/3270/3270NerdFontMono-Regular.ttf
+          weight: 700
