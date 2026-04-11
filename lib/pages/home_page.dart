@@ -48,7 +48,7 @@ class _HomePageState extends State<HomePage> {
         topBar = const TitleBar(key: ValueKey('settings'), title: 'Settings',alignSide: true);
         break;
       case 1:
-        topBar = QuoteBar(key: ValueKey('home'), quote: quote);
+        topBar = QuoteBar(key: ValueKey('home'));
         break;
       case 2:
         topBar = const TitleBar(key: ValueKey('calendar'), title: 'Calendar',alignSide: false);
